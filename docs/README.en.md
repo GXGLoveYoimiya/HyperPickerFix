@@ -2,7 +2,7 @@
 
 # Hyper Picker Fix
 
-[简体中文](README.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · **English**
+[简体中文](README.md) · [繁體中文（台灣）](README.zh-TW.md) · [繁體中文（香港）](README.zh-HK.md) · [日本語](README.ja.md) · **English** · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Русский](README.ru.md) · [Português](README.pt.md)
 
 An LSPosed module that makes apps on HyperOS use the full Xiaomi Gallery picker, with all your albums, when they ask for photos.
 

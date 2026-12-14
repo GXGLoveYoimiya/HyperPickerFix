@@ -2,7 +2,7 @@
 
 # Hyper Picker Fix
 
-**简体中文** · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [English](README.en.md)
+**简体中文** · [繁體中文（台灣）](README.zh-TW.md) · [繁體中文（香港）](README.zh-HK.md) · [日本語](README.ja.md) · [English](README.en.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Русский](README.ru.md) · [Português](README.pt.md)
 
 一个 LSPosed 模块，让 HyperOS 上应用选择照片时使用小米相册的完整选图界面，可以看到全部相册。
 
