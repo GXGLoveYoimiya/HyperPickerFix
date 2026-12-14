@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="xposed_description">Solo para HyperOS. Requiere Galería de Xiaomi. Usa el selector completo de Galería de Xiaomi con todos tus álbumes cuando las aplicaciones soliciten fotos y añade Galería al selector \"Cámara / Videocámara / Fotos y videos\". También permite elegir en Galería de Xiaomi las fotos a las que se da acceso limitado.</string>
+
+    <!-- General -->
+    <string name="common_not_shared_warning">El módulo no está activado en LSPosed, por lo que los ajustes aún no surten efecto. Activa Hyper Picker Fix en LSPosed, selecciona el ámbito recomendado y vuelve a abrir esta aplicación.</string>
+
+    <!-- Navegación -->
+    <string name="nav_home">Inicio</string>
+    <string name="nav_features">Funciones</string>
+    <string name="nav_settings">Ajustes</string>
+
+    <!-- Inicio -->
+    <string name="status_working">Activo</string>
+    <string name="status_inactive">No activado</string>
+    <string name="status_version">Versión %1$s</string>
+    <string name="status_inactive_summary">Activa el módulo en LSPosed y selecciona el ámbito recomendado</string>
+    <string name="stat_features">Funciones activas</string>
+    <string name="info_module">Módulo</string>
+    <string name="info_gallery">Galería de Xiaomi</string>
+    <string name="info_android">Android</string>
+    <string name="env_photopicker">Selector de fotos de HyperOS</string>
+    <string name="env_intentresolver">Selector del sistema</string>
+    <string name="env_found">Detectado</string>
+    <string name="env_missing">No encontrado</string>
+    <string name="env_missing_warning">Este módulo funciona solo en HyperOS y requiere Galería de Xiaomi.</string>
+    <string name="main_restart_scope">Reiniciar ámbito</string>
+    <string name="restart_scope_ok">Selector de fotos y selector del sistema reiniciados</string>
+    <string name="restart_scope_fail">Error al reiniciar. Se requiere acceso root</string>
+
+    <!-- Funciones -->
+    <string name="features_section_picker">Selección de fotos</string>
+    <string name="features_section_chooser">Selector</string>
+    <string name="pref_gallery_picker_title">Seleccionar fotos con Galería de Xiaomi</string>
+    <string name="pref_gallery_picker_sub">Cuando una aplicación solicite fotos o videos, abre el selector completo de Galería de Xiaomi en lugar de \"Acceso seguro\", que solo muestra algunos álbumes del sistema. La selección múltiple y los límites de selección siguen aplicándose.</string>
+    <string name="pref_gallery_camera_title">Mostrar cámara en el selector</string>
+    <string name="pref_gallery_camera_sub">Muestra un acceso de cámara como primer elemento en el selector de Galería de Xiaomi para tomar una foto y usarla directamente. Solo funciona al seleccionar una única imagen y requiere activar \"Seleccionar fotos con Galería de Xiaomi\".</string>
+    <string name="features_section_permission">Solicitudes de permisos</string>
+    <string name="pref_permission_gallery_title">Elegir fotos permitidas con Galería de Xiaomi</string>
+    <string name="pref_permission_gallery_sub">Cuando una aplicación solicite acceso a las fotos y elijas permitir solo algunas, elígelas en el selector completo de Galería de Xiaomi. Aquí solo se pueden añadir fotos, no quitarlas; para retirar el acceso, desactiva el permiso de fotos de la aplicación en los ajustes del sistema.</string>
+    <string name="pref_chooser_gallery_title">Añadir Galería al selector</string>
+    <string name="pref_chooser_gallery_sub">Cuando una página web o aplicación suba un archivo, añade la opción \"Galería\" al selector \"Cámara / Videocámara / Fotos y videos\".</string>
+    <string name="features_footer_note">Los cambios surten efecto de inmediato. Después de actualizar el módulo, pulsa el botón en la esquina superior derecha de la pantalla Inicio para reiniciar el ámbito.</string>
+
+    <!-- Ajustes -->
+    <string name="settings_section_general">General</string>
+    <string name="main_language_title">Idioma</string>
+    <string name="lang_summary">Idioma de visualización de esta aplicación</string>
+    <string name="lang_system">Predeterminado del sistema</string>
+    <string name="pref_floating_nav">Barra de navegación flotante</string>
+    <string name="pref_floating_nav_summary">Muestra la barra de navegación inferior como una barra flotante</string>
+    <string name="pref_nav_blur">Desenfoque de fondo</string>
+    <string name="pref_nav_blur_summary">Desenfoca el contenido detrás de la barra flotante (Android 13 o posterior)</string>
+    <string name="settings_section_update">Actualizaciones</string>
+    <string name="settings_check_now">Buscar actualizaciones</string>
+    <string name="settings_version">Versión actual %1$s</string>
+    <string name="settings_checking">Comprobando…</string>
+    <string name="settings_up_to_date">Ya tienes la última versión (%1$s)</string>
+    <string name="settings_new_version">Nueva versión %1$s disponible</string>
+    <string name="settings_tap_to_download">Versión actual %1$s. Pulsa para ver</string>
+    <string name="settings_check_failed">Error al comprobar. Revisa tu conexión de red e inténtalo de nuevo</string>
+    <string name="update_title">Versión %1$s</string>
+    <string name="update_text">Versión actual: %1$s</string>
+    <string name="update_later">Más tarde</string>
+    <string name="update_download">Descargar</string>
+    <string name="settings_section_about">Acerca de</string>
+    <string name="settings_project">Página del proyecto</string>
+    <string name="settings_issues">Informar de un problema</string>
+    <string name="settings_author">Autor</string>
+    <string name="settings_blog">Blog</string>
+    <string name="settings_license">Licencia</string>
+    <string name="settings_license_gpl3">GPL-3.0</string>
+</resources>

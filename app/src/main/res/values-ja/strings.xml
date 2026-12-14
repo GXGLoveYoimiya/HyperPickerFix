@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="xposed_description">HyperOS 専用。Xiaomi ギャラリーが必要です。アプリで写真を選択するときに、すべてのアルバムを表示できる Xiaomi ギャラリーの選択画面を使用し、「カメラ / ビデオ / 写真と動画」の選択肢にギャラリーを追加します。一部の写真へのアクセスを許可するときも、Xiaomi ギャラリーで写真を選べます。</string>
+
+    <!-- 共通 -->
+    <string name="common_not_shared_warning">モジュールが LSPosed で有効になっていないため、設定はまだ反映されません。LSPosed で Hyper Picker Fix を有効にして推奨スコープを選択し、このアプリを開き直してください。</string>
+
+    <!-- ナビゲーション -->
+    <string name="nav_home">ホーム</string>
+    <string name="nav_features">機能</string>
+    <string name="nav_settings">設定</string>
+
+    <!-- ホーム -->
+    <string name="status_working">動作中</string>
+    <string name="status_inactive">無効</string>
+    <string name="status_version">バージョン %1$s</string>
+    <string name="status_inactive_summary">LSPosed でモジュールを有効にし、推奨スコープを選択してください</string>
+    <string name="stat_features">有効な機能</string>
+    <string name="info_module">モジュール</string>
+    <string name="info_gallery">Xiaomi ギャラリー</string>
+    <string name="info_android">Android</string>
+    <string name="env_photopicker">HyperOS フォトピッカー</string>
+    <string name="env_intentresolver">システムの選択画面</string>
+    <string name="env_found">検出済み</string>
+    <string name="env_missing">見つかりません</string>
+    <string name="env_missing_warning">このモジュールは HyperOS 専用で、Xiaomi ギャラリーが必要です。</string>
+    <string name="main_restart_scope">スコープを再起動</string>
+    <string name="restart_scope_ok">フォトピッカーとシステムの選択画面を再起動しました</string>
+    <string name="restart_scope_fail">再起動に失敗しました。root 権限が必要です</string>
+
+    <!-- 機能 -->
+    <string name="features_section_picker">写真の選択</string>
+    <string name="features_section_chooser">選択画面</string>
+    <string name="pref_gallery_picker_title">Xiaomi ギャラリーで写真を選択</string>
+    <string name="pref_gallery_picker_sub">アプリが写真や動画を求めたときに、一部のシステムアルバムしか表示されない「安全なアクセス」の代わりに、Xiaomi ギャラリーの選択画面を開きます。複数選択と選択数の上限はそのまま有効です。</string>
+    <string name="pref_gallery_camera_title">選択画面にカメラを表示</string>
+    <string name="pref_gallery_camera_sub">Xiaomi ギャラリーの選択画面の先頭にカメラを表示し、撮影した写真をそのまま使えるようにします。画像を 1 枚選択するときのみ有効で、「Xiaomi ギャラリーで写真を選択」をオンにする必要があります。</string>
+    <string name="features_section_permission">権限のリクエスト</string>
+    <string name="pref_permission_gallery_title">許可する写真を Xiaomi ギャラリーで選択</string>
+    <string name="pref_permission_gallery_sub">アプリが写真へのアクセスを求めたときに一部の写真のみ許可を選ぶと、Xiaomi ギャラリーの選択画面で写真を選べます。ここでは写真の追加のみ可能で、許可済みの写真は取り消せません。取り消すには、システム設定でアプリの写真の権限をオフにしてください。</string>
+    <string name="pref_chooser_gallery_title">選択画面にギャラリーを追加</string>
+    <string name="pref_chooser_gallery_sub">Web ページやアプリでファイルをアップロードするときに、「カメラ / ビデオ / 写真と動画」の選択画面に「ギャラリー」を追加します。</string>
+    <string name="features_footer_note">変更はすぐに反映されます。モジュールを更新した後は、ホーム画面右上のボタンでスコープを再起動してください。</string>
+
+    <!-- 設定 -->
+    <string name="settings_section_general">一般</string>
+    <string name="main_language_title">言語</string>
+    <string name="lang_summary">このアプリの表示言語</string>
+    <string name="lang_system">システムに従う</string>
+    <string name="pref_floating_nav">フローティングナビゲーションバー</string>
+    <string name="pref_floating_nav_summary">下部のナビゲーションバーをフローティング表示にします</string>
+    <string name="pref_nav_blur">背景のぼかし</string>
+    <string name="pref_nav_blur_summary">フローティングバーの背後をぼかします（Android 13 以降）</string>
+    <string name="settings_section_update">アップデート</string>
+    <string name="settings_check_now">アップデートを確認</string>
+    <string name="settings_version">現在のバージョン %1$s</string>
+    <string name="settings_checking">確認中…</string>
+    <string name="settings_up_to_date">最新バージョンです（%1$s）</string>
+    <string name="settings_new_version">新しいバージョン %1$s があります</string>
+    <string name="settings_tap_to_download">現在のバージョン %1$s。タップして表示</string>
+    <string name="settings_check_failed">確認できませんでした。ネットワーク接続を確認して、もう一度お試しください</string>
+    <string name="update_title">バージョン %1$s</string>
+    <string name="update_text">現在のバージョン：%1$s</string>
+    <string name="update_later">後で</string>
+    <string name="update_download">ダウンロード</string>
+    <string name="settings_section_about">このアプリについて</string>
+    <string name="settings_project">プロジェクトページ</string>
+    <string name="settings_issues">問題を報告</string>
+    <string name="settings_author">作者</string>
+    <string name="settings_blog">ブログ</string>
+    <string name="settings_license">ライセンス</string>
+    <string name="settings_license_gpl3">GPL-3.0</string>
+</resources>

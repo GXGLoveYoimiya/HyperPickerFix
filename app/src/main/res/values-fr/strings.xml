@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="xposed_description">Uniquement pour HyperOS. Nécessite la Galerie Xiaomi. Utilise le sélecteur complet de la Galerie Xiaomi avec tous vos albums lorsque les applications demandent des photos, et ajoute la Galerie au sélecteur « Appareil photo / Caméra / Photos et vidéos ». Permet aussi de choisir dans la Galerie Xiaomi les photos autorisées lors d\'un accès limité.</string>
+
+    <!-- Commun -->
+    <string name="common_not_shared_warning">Le module n\'est pas activé dans LSPosed, les paramètres ne peuvent donc pas encore s\'appliquer. Activez Hyper Picker Fix dans LSPosed, sélectionnez la portée recommandée, puis rouvrez cette application.</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Accueil</string>
+    <string name="nav_features">Fonctions</string>
+    <string name="nav_settings">Paramètres</string>
+
+    <!-- Accueil -->
+    <string name="status_working">Actif</string>
+    <string name="status_inactive">Désactivé</string>
+    <string name="status_version">Version %1$s</string>
+    <string name="status_inactive_summary">Activez le module dans LSPosed et sélectionnez la portée recommandée</string>
+    <string name="stat_features">Fonctions activées</string>
+    <string name="info_module">Module</string>
+    <string name="info_gallery">Galerie Xiaomi</string>
+    <string name="info_android">Android</string>
+    <string name="env_photopicker">Sélecteur de photos HyperOS</string>
+    <string name="env_intentresolver">Sélecteur système</string>
+    <string name="env_found">Détecté</string>
+    <string name="env_missing">Introuvable</string>
+    <string name="env_missing_warning">Ce module fonctionne uniquement sous HyperOS et nécessite la Galerie Xiaomi.</string>
+    <string name="main_restart_scope">Redémarrer la portée</string>
+    <string name="restart_scope_ok">Sélecteur de photos et sélecteur système redémarrés</string>
+    <string name="restart_scope_fail">Échec du redémarrage. L\'accès root est requis</string>
+
+    <!-- Fonctionnalités -->
+    <string name="features_section_picker">Sélection de photos</string>
+    <string name="features_section_chooser">Sélecteur</string>
+    <string name="pref_gallery_picker_title">Sélectionner les photos avec la Galerie Xiaomi</string>
+    <string name="pref_gallery_picker_sub">Lorsqu\'une application demande des photos ou des vidéos, ouvre le sélecteur complet de la Galerie Xiaomi au lieu de « Accès sécurisé », qui n\'affiche que certains albums système. La sélection multiple et les limites de sélection restent actives.</string>
+    <string name="pref_gallery_camera_title">Afficher l\'appareil photo dans le sélecteur</string>
+    <string name="pref_gallery_camera_sub">Affiche une vignette appareil photo en première position dans le sélecteur de la Galerie Xiaomi afin de prendre une photo et de l\'utiliser directement. Fonctionne uniquement lors de la sélection d\'une seule image et nécessite « Sélectionner les photos avec la Galerie Xiaomi ».</string>
+    <string name="features_section_permission">Demandes d\'autorisation</string>
+    <string name="pref_permission_gallery_title">Choisir les photos autorisées avec la Galerie Xiaomi</string>
+    <string name="pref_permission_gallery_sub">Lorsqu\'une application demande l\'accès aux photos et que vous choisissez de n\'en autoriser que certaines, choisissez-les dans le sélecteur complet de la Galerie Xiaomi. Ici, vous pouvez seulement ajouter des photos, pas en retirer ; pour révoquer l\'accès, désactivez l\'autorisation Photos de l\'application dans les paramètres du système.</string>
+    <string name="pref_chooser_gallery_title">Ajouter la Galerie au sélecteur</string>
+    <string name="pref_chooser_gallery_sub">Lorsqu\'une page web ou une application importe un fichier, ajoute l\'option « Galerie » au sélecteur « Appareil photo / Caméra / Photos et vidéos ».</string>
+    <string name="features_footer_note">Les modifications s\'appliquent immédiatement. Après la mise à jour du module, appuyez sur le bouton en haut à droite de l\'écran Accueil pour redémarrer la portée.</string>
+
+    <!-- Paramètres -->
+    <string name="settings_section_general">Général</string>
+    <string name="main_language_title">Langue</string>
+    <string name="lang_summary">Langue d\'affichage de cette application</string>
+    <string name="lang_system">Suivre le système</string>
+    <string name="pref_floating_nav">Barre de navigation flottante</string>
+    <string name="pref_floating_nav_summary">Afficher la barre de navigation inférieure sous forme flottante</string>
+    <string name="pref_nav_blur">Flou d\'arrière-plan</string>
+    <string name="pref_nav_blur_summary">Flouter le contenu derrière la barre flottante (Android 13 ou version ultérieure)</string>
+    <string name="settings_section_update">Mises à jour</string>
+    <string name="settings_check_now">Rechercher des mises à jour</string>
+    <string name="settings_version">Version actuelle %1$s</string>
+    <string name="settings_checking">Vérification…</string>
+    <string name="settings_up_to_date">Vous disposez de la dernière version (%1$s)</string>
+    <string name="settings_new_version">Nouvelle version %1$s disponible</string>
+    <string name="settings_tap_to_download">Version actuelle %1$s. Appuyez pour voir</string>
+    <string name="settings_check_failed">Échec de la vérification. Vérifiez votre connexion réseau et réessayez</string>
+    <string name="update_title">Version %1$s</string>
+    <string name="update_text">Version actuelle : %1$s</string>
+    <string name="update_later">Plus tard</string>
+    <string name="update_download">Télécharger</string>
+    <string name="settings_section_about">À propos</string>
+    <string name="settings_project">Page du projet</string>
+    <string name="settings_issues">Signaler un problème</string>
+    <string name="settings_author">Auteur</string>
+    <string name="settings_blog">Blog</string>
+    <string name="settings_license">Licence</string>
+    <string name="settings_license_gpl3">GPL-3.0</string>
+</resources>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="xposed_description">HyperOS 전용이며 Xiaomi 갤러리가 필요합니다. 앱에서 사진을 선택할 때 모든 앨범이 표시되는 Xiaomi 갤러리의 전체 선택 화면을 사용하고, \"카메라 / 캠코더 / 사진 및 동영상\" 선택 창에 갤러리를 추가합니다. 일부 사진만 허용할 때도 Xiaomi 갤러리에서 사진을 고를 수 있습니다.</string>
+
+    <!-- 공통 -->
+    <string name="common_not_shared_warning">LSPosed에서 모듈이 활성화되지 않아 설정이 아직 적용되지 않습니다. LSPosed에서 Hyper Picker Fix를 활성화하고 권장 범위를 선택한 다음 이 앱을 다시 여세요.</string>
+
+    <!-- 탐색 -->
+    <string name="nav_home">홈</string>
+    <string name="nav_features">기능</string>
+    <string name="nav_settings">설정</string>
+
+    <!-- 홈 -->
+    <string name="status_working">작동 중</string>
+    <string name="status_inactive">비활성화됨</string>
+    <string name="status_version">버전 %1$s</string>
+    <string name="status_inactive_summary">LSPosed에서 모듈을 활성화하고 권장 범위를 선택하세요</string>
+    <string name="stat_features">켜진 기능</string>
+    <string name="info_module">모듈</string>
+    <string name="info_gallery">Xiaomi 갤러리</string>
+    <string name="info_android">Android</string>
+    <string name="env_photopicker">HyperOS 사진 선택기</string>
+    <string name="env_intentresolver">시스템 선택 창</string>
+    <string name="env_found">감지됨</string>
+    <string name="env_missing">찾을 수 없음</string>
+    <string name="env_missing_warning">이 모듈은 HyperOS 전용이며 Xiaomi 갤러리가 필요합니다.</string>
+    <string name="main_restart_scope">범위 재시작</string>
+    <string name="restart_scope_ok">사진 선택기와 시스템 선택 창을 재시작했습니다</string>
+    <string name="restart_scope_fail">재시작에 실패했습니다. root 권한이 필요합니다</string>
+
+    <!-- 기능 -->
+    <string name="features_section_picker">사진 선택</string>
+    <string name="features_section_chooser">선택 창</string>
+    <string name="pref_gallery_picker_title">Xiaomi 갤러리로 사진 선택</string>
+    <string name="pref_gallery_picker_sub">앱에서 사진이나 동영상을 요청할 때 일부 시스템 앨범만 표시되는 \"보안 액세스\" 대신 Xiaomi 갤러리의 전체 선택 화면을 엽니다. 다중 선택과 선택 개수 제한은 그대로 적용됩니다.</string>
+    <string name="pref_gallery_camera_title">선택 화면에 카메라 표시</string>
+    <string name="pref_gallery_camera_sub">Xiaomi 갤러리 선택 화면의 첫 번째 칸에 카메라를 표시하여 촬영한 사진을 바로 사용할 수 있습니다. 이미지를 한 장만 선택할 때 작동하며, \"Xiaomi 갤러리로 사진 선택\"을 함께 켜야 합니다.</string>
+    <string name="features_section_permission">권한 요청</string>
+    <string name="pref_permission_gallery_title">허용할 사진을 Xiaomi 갤러리에서 선택</string>
+    <string name="pref_permission_gallery_sub">앱이 사진 접근 권한을 요청할 때 일부 사진만 허용을 선택하면 Xiaomi 갤러리의 전체 선택 화면에서 사진을 고릅니다. 여기서는 사진을 추가만 할 수 있고 허용한 사진을 취소할 수는 없습니다. 취소하려면 시스템 설정에서 앱의 사진 권한을 끄세요.</string>
+    <string name="pref_chooser_gallery_title">선택 창에 갤러리 추가</string>
+    <string name="pref_chooser_gallery_sub">웹페이지나 앱에서 파일을 업로드할 때 \"카메라 / 캠코더 / 사진 및 동영상\" 선택 창에 \"갤러리\" 옵션을 추가합니다.</string>
+    <string name="features_footer_note">변경 사항은 즉시 적용됩니다. 모듈을 업데이트한 후에는 홈 화면 오른쪽 상단의 버튼을 눌러 범위를 재시작하세요.</string>
+
+    <!-- 설정 -->
+    <string name="settings_section_general">일반</string>
+    <string name="main_language_title">언어</string>
+    <string name="lang_summary">이 앱의 표시 언어</string>
+    <string name="lang_system">시스템 설정 따르기</string>
+    <string name="pref_floating_nav">플로팅 내비게이션 바</string>
+    <string name="pref_floating_nav_summary">하단 내비게이션 바를 플로팅 스타일로 표시합니다</string>
+    <string name="pref_nav_blur">배경 흐림</string>
+    <string name="pref_nav_blur_summary">플로팅 바 뒤의 콘텐츠를 흐리게 처리합니다(Android 13 이상)</string>
+    <string name="settings_section_update">업데이트</string>
+    <string name="settings_check_now">업데이트 확인</string>
+    <string name="settings_version">현재 버전 %1$s</string>
+    <string name="settings_checking">확인 중…</string>
+    <string name="settings_up_to_date">최신 버전입니다(%1$s)</string>
+    <string name="settings_new_version">새 버전 %1$s 사용 가능</string>
+    <string name="settings_tap_to_download">현재 버전 %1$s. 탭하여 보기</string>
+    <string name="settings_check_failed">확인에 실패했습니다. 네트워크 연결을 확인한 후 다시 시도하세요</string>
+    <string name="update_title">버전 %1$s</string>
+    <string name="update_text">현재 버전: %1$s</string>
+    <string name="update_later">나중에</string>
+    <string name="update_download">다운로드</string>
+    <string name="settings_section_about">정보</string>
+    <string name="settings_project">프로젝트 페이지</string>
+    <string name="settings_issues">문제 신고</string>
+    <string name="settings_author">개발자</string>
+    <string name="settings_blog">블로그</string>
+    <string name="settings_license">오픈소스 라이선스</string>
+    <string name="settings_license_gpl3">GPL-3.0</string>
+</resources>

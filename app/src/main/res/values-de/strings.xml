@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="xposed_description">Nur für HyperOS. Erfordert die Xiaomi Galerie. Verwendet die vollständige Auswahlansicht der Xiaomi Galerie mit allen Alben, wenn Apps Fotos anfordern, und fügt die Galerie zur Auswahl „Kamera / Camcorder / Fotos &amp; Videos“ hinzu. Auch beim Erlauben einzelner Fotos lassen sich diese in der Xiaomi Galerie auswählen.</string>
+
+    <!-- Allgemein -->
+    <string name="common_not_shared_warning">Das Modul ist in LSPosed nicht aktiviert, daher werden Einstellungen noch nicht übernommen. Aktivieren Sie Hyper Picker Fix in LSPosed, wählen Sie den empfohlenen Bereich aus und öffnen Sie diese App erneut.</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Start</string>
+    <string name="nav_features">Funktionen</string>
+    <string name="nav_settings">Einstellungen</string>
+
+    <!-- Start -->
+    <string name="status_working">Aktiv</string>
+    <string name="status_inactive">Nicht aktiviert</string>
+    <string name="status_version">Version %1$s</string>
+    <string name="status_inactive_summary">Aktivieren Sie das Modul in LSPosed und wählen Sie den empfohlenen Bereich aus</string>
+    <string name="stat_features">Aktive Funktionen</string>
+    <string name="info_module">Modul</string>
+    <string name="info_gallery">Xiaomi Galerie</string>
+    <string name="info_android">Android</string>
+    <string name="env_photopicker">HyperOS-Fotoauswahl</string>
+    <string name="env_intentresolver">Systemauswahl</string>
+    <string name="env_found">Gefunden</string>
+    <string name="env_missing">Nicht gefunden</string>
+    <string name="env_missing_warning">Dieses Modul funktioniert nur unter HyperOS und erfordert die Xiaomi Galerie.</string>
+    <string name="main_restart_scope">Bereich neu starten</string>
+    <string name="restart_scope_ok">Fotoauswahl und Systemauswahl wurden neu gestartet</string>
+    <string name="restart_scope_fail">Neustart fehlgeschlagen. Es sind root-Rechte erforderlich</string>
+
+    <!-- Funktionen -->
+    <string name="features_section_picker">Fotoauswahl</string>
+    <string name="features_section_chooser">Auswahldialog</string>
+    <string name="pref_gallery_picker_title">Fotos mit Xiaomi Galerie auswählen</string>
+    <string name="pref_gallery_picker_sub">Wenn eine App Fotos oder Videos anfordert, wird die vollständige Auswahlansicht der Xiaomi Galerie anstelle von „Sicherer Zugriff“ geöffnet, das nur einige Systemalben anzeigt. Mehrfachauswahl und Auswahllimits gelten weiterhin.</string>
+    <string name="pref_gallery_camera_title">Kamera in der Auswahl anzeigen</string>
+    <string name="pref_gallery_camera_sub">Zeigt eine Kamera-Kachel als erstes Element in der Auswahl der Xiaomi Galerie an, um direkt ein Foto aufzunehmen und zu verwenden. Funktioniert nur bei Einzelauswahl eines Bildes und erfordert „Fotos mit Xiaomi Galerie auswählen“.</string>
+    <string name="features_section_permission">Berechtigungsanfragen</string>
+    <string name="pref_permission_gallery_title">Erlaubte Fotos mit der Xiaomi Galerie auswählen</string>
+    <string name="pref_permission_gallery_sub">Wenn eine App Zugriff auf Fotos anfordert und Sie nur einige Fotos erlauben, wählen Sie diese in der vollständigen Auswahlansicht der Xiaomi Galerie aus. Hier können Fotos nur hinzugefügt, nicht entfernt werden; zum Widerrufen deaktivieren Sie die Fotoberechtigung der App in den Systemeinstellungen.</string>
+    <string name="pref_chooser_gallery_title">Galerie zum Auswahldialog hinzufügen</string>
+    <string name="pref_chooser_gallery_sub">Fügt beim Hochladen einer Datei über eine Webseite oder App die Option „Galerie“ zum Auswahldialog „Kamera / Camcorder / Fotos &amp; Videos“ hinzu.</string>
+    <string name="features_footer_note">Änderungen werden sofort übernommen. Tippen Sie nach einer Modulaktualisierung auf die Schaltfläche oben rechts auf der Startseite, um den Bereich neu zu starten.</string>
+
+    <!-- Einstellungen -->
+    <string name="settings_section_general">Allgemein</string>
+    <string name="main_language_title">Sprache</string>
+    <string name="lang_summary">Anzeigesprache dieser App</string>
+    <string name="lang_system">Systemstandard</string>
+    <string name="pref_floating_nav">Schwebende Navigationsleiste</string>
+    <string name="pref_floating_nav_summary">Untere Navigationsleiste schwebend darstellen</string>
+    <string name="pref_nav_blur">Hintergrundunschärfe</string>
+    <string name="pref_nav_blur_summary">Inhalt hinter der schwebenden Leiste weichzeichnen (Android 13 oder neuer)</string>
+    <string name="settings_section_update">Updates</string>
+    <string name="settings_check_now">Nach Updates suchen</string>
+    <string name="settings_version">Aktuelle Version %1$s</string>
+    <string name="settings_checking">Wird gesucht…</string>
+    <string name="settings_up_to_date">Sie verwenden die neueste Version (%1$s)</string>
+    <string name="settings_new_version">Neue Version %1$s verfügbar</string>
+    <string name="settings_tap_to_download">Aktuelle Version %1$s. Zum Anzeigen tippen</string>
+    <string name="settings_check_failed">Prüfung fehlgeschlagen. Prüfen Sie Ihre Netzwerkverbindung und versuchen Sie es erneut</string>
+    <string name="update_title">Version %1$s</string>
+    <string name="update_text">Aktuelle Version: %1$s</string>
+    <string name="update_later">Später</string>
+    <string name="update_download">Herunterladen</string>
+    <string name="settings_section_about">Über</string>
+    <string name="settings_project">Projektseite</string>
+    <string name="settings_issues">Problem melden</string>
+    <string name="settings_author">Autor</string>
+    <string name="settings_blog">Blog</string>
+    <string name="settings_license">Lizenz</string>
+    <string name="settings_license_gpl3">GPL-3.0</string>
+</resources>

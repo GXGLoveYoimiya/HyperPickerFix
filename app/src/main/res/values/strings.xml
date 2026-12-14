@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Hyper Picker Fix</string>
+    <string name="xposed_description">HyperOS only. Requires Xiaomi Gallery. Uses the full Xiaomi Gallery picker, with all your albums, when apps ask for photos, and adds Gallery to the \"Camera / Camcorder / Photos &amp; videos\" chooser. Also lets you pick the photos to allow in Xiaomi Gallery when granting limited photo access.</string>
+
+    <!-- Common -->
+    <string name="common_not_shared_warning">The module is not enabled in LSPosed, so settings cannot take effect yet. Enable Hyper Picker Fix in LSPosed, select the recommended scope, then reopen this app.</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_features">Features</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Home -->
+    <string name="status_working">Active</string>
+    <string name="status_inactive">Not enabled</string>
+    <string name="status_version">Version %1$s</string>
+    <string name="status_inactive_summary">Enable the module in LSPosed and select the recommended scope</string>
+    <string name="stat_features">Features on</string>
+    <string name="info_module">Module</string>
+    <string name="info_gallery">Xiaomi Gallery</string>
+    <string name="info_android">Android</string>
+    <string name="env_photopicker">HyperOS photo picker</string>
+    <string name="env_intentresolver">System chooser</string>
+    <string name="env_found">Found</string>
+    <string name="env_missing">Not found</string>
+    <string name="env_missing_warning">This module works only on HyperOS and requires Xiaomi Gallery.</string>
+    <string name="main_restart_scope">Restart scope</string>
+    <string name="restart_scope_ok">Photo picker and system chooser restarted</string>
+    <string name="restart_scope_fail">Restart failed. Root access is required</string>
+
+    <!-- Features -->
+    <string name="features_section_picker">Photo picking</string>
+    <string name="features_section_chooser">Chooser</string>
+    <string name="pref_gallery_picker_title">Pick photos with Xiaomi Gallery</string>
+    <string name="pref_gallery_picker_sub">When an app asks for photos or videos, open the full Xiaomi Gallery picker instead of \"Secure access\", which shows only some system albums. Multiple selection and selection limits still apply.</string>
+    <string name="pref_gallery_camera_title">Show camera in the picker</string>
+    <string name="pref_gallery_camera_sub">Show a camera tile as the first item in the Xiaomi Gallery picker, so you can take a photo and use it directly. Works only when picking a single image, and requires \"Pick photos with Xiaomi Gallery\".</string>
+    <string name="features_section_permission">Permission requests</string>
+    <string name="pref_permission_gallery_title">Pick allowed photos with Xiaomi Gallery</string>
+    <string name="pref_permission_gallery_sub">When an app asks for photo access and you choose to allow only some photos, pick them in the full Xiaomi Gallery picker. Photos can only be added here, not removed; to take back access, turn off the app\'s photo permission in system settings.</string>
+    <string name="pref_chooser_gallery_title">Add Gallery to the chooser</string>
+    <string name="pref_chooser_gallery_sub">When a web page or app uploads a file, add a \"Gallery\" option to the \"Camera / Camcorder / Photos &amp; videos\" chooser.</string>
+    <string name="features_footer_note">Changes take effect immediately. After updating the module, tap the button at the top right of the Home page to restart the scope.</string>
+
+    <!-- Settings -->
+    <string name="settings_section_general">General</string>
+    <string name="main_language_title">Language</string>
+    <string name="lang_summary">Display language of this app</string>
+    <string name="lang_system">Follow system</string>
+    <string name="pref_floating_nav">Floating navigation bar</string>
+    <string name="pref_floating_nav_summary">Show the bottom navigation bar as a floating bar</string>
+    <string name="pref_nav_blur">Background blur</string>
+    <string name="pref_nav_blur_summary">Blur the content behind the floating bar (Android 13 or later)</string>
+    <string name="settings_section_update">Updates</string>
+    <string name="settings_check_now">Check for updates</string>
+    <string name="settings_version">Current version %1$s</string>
+    <string name="settings_checking">Checking…</string>
+    <string name="settings_up_to_date">You have the latest version (%1$s)</string>
+    <string name="settings_new_version">New version %1$s available</string>
+    <string name="settings_tap_to_download">Current version %1$s. Tap to view</string>
+    <string name="settings_check_failed">Check failed. Check your network connection and try again</string>
+    <string name="update_title">Version %1$s</string>
+    <string name="update_text">Current version: %1$s</string>
+    <string name="update_later">Later</string>
+    <string name="update_download">Download</string>
+    <string name="settings_section_about">About</string>
+    <string name="settings_project">Project page</string>
+    <string name="settings_issues">Report an issue</string>
+    <string name="settings_author">Author</string>
+    <string name="settings_blog">Blog</string>
+    <string name="settings_license">License</string>
+    <string name="settings_license_gpl3">GPL-3.0</string>
+</resources>

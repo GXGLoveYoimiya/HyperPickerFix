@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="xposed_description">只適用於 HyperOS，需要小米相簿。應用程式選擇相片時改用小米相簿的完整選圖介面（顯示全部相簿），並在「拍照 / 錄影 / 相片和影片」選擇框中加入相簿。授權部分相片時亦可用小米相簿挑選。</string>
+
+    <!-- 通用 -->
+    <string name="common_not_shared_warning">模組未在 LSPosed 中啟用，設定暫時無法生效。請在 LSPosed 中啟用 Hyper Picker Fix 並勾選建議的作用域，然後重新開啟本應用程式。</string>
+
+    <!-- 導航列 -->
+    <string name="nav_home">主頁</string>
+    <string name="nav_features">功能</string>
+    <string name="nav_settings">設定</string>
+
+    <!-- 主頁 -->
+    <string name="status_working">運作中</string>
+    <string name="status_inactive">未啟用</string>
+    <string name="status_version">版本 %1$s</string>
+    <string name="status_inactive_summary">請在 LSPosed 中啟用模組並勾選建議的作用域</string>
+    <string name="stat_features">已開啟功能</string>
+    <string name="info_module">模組</string>
+    <string name="info_gallery">小米相簿</string>
+    <string name="info_android">Android</string>
+    <string name="env_photopicker">HyperOS 相片選擇器</string>
+    <string name="env_intentresolver">系統選擇框</string>
+    <string name="env_found">已找到</string>
+    <string name="env_missing">未找到</string>
+    <string name="env_missing_warning">本模組只適用於 HyperOS，並需要小米相簿。</string>
+    <string name="main_restart_scope">重新啟動作用域</string>
+    <string name="restart_scope_ok">已重新啟動相片選擇器和系統選擇框</string>
+    <string name="restart_scope_fail">重新啟動失敗，需要 root 權限</string>
+
+    <!-- 功能 -->
+    <string name="features_section_picker">選擇相片</string>
+    <string name="features_section_chooser">選擇框</string>
+    <string name="pref_gallery_picker_title">使用小米相簿選擇相片</string>
+    <string name="pref_gallery_picker_sub">應用程式請求選擇相片或影片時，開啟小米相簿的完整選圖介面，代替只顯示部分系統相簿的「安全存取」。多選和數量限制照常有效。</string>
+    <string name="pref_gallery_camera_title">在選圖介面顯示拍照入口</string>
+    <string name="pref_gallery_camera_sub">在小米相簿選圖介面的第一格顯示相機，可直接拍攝並選用。只在單選圖片時有效，須同時開啟「使用小米相簿選擇相片」。</string>
+    <string name="features_section_permission">權限要求</string>
+    <string name="pref_permission_gallery_title">用小米相簿選擇授權相片</string>
+    <string name="pref_permission_gallery_sub">應用程式要求相簿權限時選擇只允許部分相片，會改為在小米相簿的完整選圖介面中挑選。這裡只能追加相片，無法取消已授權的相片；如需收回，請在系統設定中關閉該應用程式的相片權限。</string>
+    <string name="pref_chooser_gallery_title">在選擇框中加入相簿</string>
+    <string name="pref_chooser_gallery_sub">網頁或應用程式上載檔案時，在「拍照 / 錄影 / 相片和影片」選擇框中加入「相簿」選項。</string>
+    <string name="features_footer_note">設定修改後立即生效。更新模組後，請點按主頁右上角的按鈕重新啟動作用域。</string>
+
+    <!-- 設定 -->
+    <string name="settings_section_general">一般</string>
+    <string name="main_language_title">語言</string>
+    <string name="lang_summary">本應用程式的顯示語言</string>
+    <string name="lang_system">跟隨系統</string>
+    <string name="pref_floating_nav">懸浮導航列</string>
+    <string name="pref_floating_nav_summary">將底部導航列顯示為懸浮樣式</string>
+    <string name="pref_nav_blur">背景模糊</string>
+    <string name="pref_nav_blur_summary">模糊懸浮導航列後方的內容（需要 Android 13 或更新版本）</string>
+    <string name="settings_section_update">更新</string>
+    <string name="settings_check_now">檢查更新</string>
+    <string name="settings_version">目前版本 %1$s</string>
+    <string name="settings_checking">正在檢查…</string>
+    <string name="settings_up_to_date">已是最新版本（%1$s）</string>
+    <string name="settings_new_version">發現新版本 %1$s</string>
+    <string name="settings_tap_to_download">目前版本 %1$s，點按查看</string>
+    <string name="settings_check_failed">檢查失敗，請檢查網絡連線後再試</string>
+    <string name="update_title">新版本 %1$s</string>
+    <string name="update_text">目前版本：%1$s</string>
+    <string name="update_later">稍後</string>
+    <string name="update_download">下載</string>
+    <string name="settings_section_about">關於</string>
+    <string name="settings_project">項目主頁</string>
+    <string name="settings_issues">問題回報</string>
+    <string name="settings_author">作者</string>
+    <string name="settings_blog">網誌</string>
+    <string name="settings_license">開源許可</string>
+    <string name="settings_license_gpl3">GPL-3.0</string>
+</resources>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="xposed_description">Только для HyperOS. Требуется Галерея Xiaomi. Открывает полный экран выбора Галереи Xiaomi со всеми альбомами при запросе фото приложениями и добавляет Галерею в меню выбора «Камера / Видеокамера / Фото и видео». Также позволяет выбирать в Галерее Xiaomi фото, к которым разрешается ограниченный доступ.</string>
+
+    <!-- Общее -->
+    <string name="common_not_shared_warning">Модуль не включён в LSPosed, поэтому настройки пока не применяются. Включите Hyper Picker Fix в LSPosed, выберите рекомендуемую область и откройте это приложение заново.</string>
+
+    <!-- Навигация -->
+    <string name="nav_home">Главная</string>
+    <string name="nav_features">Функции</string>
+    <string name="nav_settings">Настройки</string>
+
+    <!-- Главная -->
+    <string name="status_working">Активен</string>
+    <string name="status_inactive">Не включён</string>
+    <string name="status_version">Версия %1$s</string>
+    <string name="status_inactive_summary">Включите модуль в LSPosed и выберите рекомендуемую область</string>
+    <string name="stat_features">Активные функции</string>
+    <string name="info_module">Модуль</string>
+    <string name="info_gallery">Галерея Xiaomi</string>
+    <string name="info_android">Android</string>
+    <string name="env_photopicker">Выбор фото HyperOS</string>
+    <string name="env_intentresolver">Системное меню выбора</string>
+    <string name="env_found">Найдено</string>
+    <string name="env_missing">Не найдено</string>
+    <string name="env_missing_warning">Этот модуль работает только на HyperOS и требует Галерею Xiaomi.</string>
+    <string name="main_restart_scope">Перезапустить область</string>
+    <string name="restart_scope_ok">Выбор фото и системное меню выбора перезапущены</string>
+    <string name="restart_scope_fail">Не удалось перезапустить. Требуются права root</string>
+
+    <!-- Функции -->
+    <string name="features_section_picker">Выбор фото</string>
+    <string name="features_section_chooser">Меню выбора</string>
+    <string name="pref_gallery_picker_title">Выбирать фото через Галерею Xiaomi</string>
+    <string name="pref_gallery_picker_sub">Когда приложение запрашивает фото или видео, открывать полный экран выбора Галереи Xiaomi вместо «Безопасного доступа», где отображаются только некоторые системные альбомы. Множественный выбор и ограничения по количеству сохраняются.</string>
+    <string name="pref_gallery_camera_title">Показывать камеру при выборе</string>
+    <string name="pref_gallery_camera_sub">Показывать плитку камеры первым элементом в интерфейсе выбора Галереи Xiaomi, чтобы сразу сделать снимок и использовать его. Работает только при выборе одного изображения и требует включённого пункта «Выбирать фото через Галерею Xiaomi».</string>
+    <string name="features_section_permission">Запросы разрешений</string>
+    <string name="pref_permission_gallery_title">Выбирать разрешённые фото через Галерею Xiaomi</string>
+    <string name="pref_permission_gallery_sub">Когда приложение запрашивает доступ к фото и вы разрешаете только некоторые, они выбираются в полном интерфейсе выбора Галереи Xiaomi. Здесь фото можно только добавить, но не убрать; чтобы отозвать доступ, отключите разрешение на фото для приложения в настройках системы.</string>
+    <string name="pref_chooser_gallery_title">Добавить Галерею в меню выбора</string>
+    <string name="pref_chooser_gallery_sub">При загрузке файла на веб-странице или в приложении добавлять пункт «Галерея» в меню выбора «Камера / Видеокамера / Фото и видео».</string>
+    <string name="features_footer_note">Изменения вступают в силу сразу. После обновления модуля нажмите кнопку в правом верхнем углу экрана «Главная», чтобы перезапустить область.</string>
+
+    <!-- Настройки -->
+    <string name="settings_section_general">Основные</string>
+    <string name="main_language_title">Язык</string>
+    <string name="lang_summary">Язык интерфейса этого приложения</string>
+    <string name="lang_system">Как в системе</string>
+    <string name="pref_floating_nav">Плавающая панель навигации</string>
+    <string name="pref_floating_nav_summary">Показывать нижнюю панель навигации в виде плавающей панели</string>
+    <string name="pref_nav_blur">Размытие фона</string>
+    <string name="pref_nav_blur_summary">Размывать содержимое за плавающей панелью (Android 13 и выше)</string>
+    <string name="settings_section_update">Обновления</string>
+    <string name="settings_check_now">Проверить обновления</string>
+    <string name="settings_version">Текущая версия %1$s</string>
+    <string name="settings_checking">Проверка…</string>
+    <string name="settings_up_to_date">Установлена последняя версия (%1$s)</string>
+    <string name="settings_new_version">Доступна новая версия %1$s</string>
+    <string name="settings_tap_to_download">Текущая версия %1$s. Нажмите, чтобы открыть</string>
+    <string name="settings_check_failed">Не удалось проверить обновления. Проверьте подключение к сети и повторите попытку</string>
+    <string name="update_title">Версия %1$s</string>
+    <string name="update_text">Текущая версия: %1$s</string>
+    <string name="update_later">Позже</string>
+    <string name="update_download">Скачать</string>
+    <string name="settings_section_about">О приложении</string>
+    <string name="settings_project">Страница проекта</string>
+    <string name="settings_issues">Сообщить о проблеме</string>
+    <string name="settings_author">Автор</string>
+    <string name="settings_blog">Блог</string>
+    <string name="settings_license">Лицензия</string>
+    <string name="settings_license_gpl3">GPL-3.0</string>
+</resources>
