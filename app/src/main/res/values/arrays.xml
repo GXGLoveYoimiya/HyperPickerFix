@@ -4,5 +4,6 @@
         <item>com.android.photopicker</item>
         <item>com.android.intentresolver</item>
         <item>com.android.providers.media.module</item>
+        <item>com.miui.gallery</item>
     </string-array>
 </resources>

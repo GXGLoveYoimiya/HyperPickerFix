@@ -35,6 +35,8 @@
     <string name="pref_gallery_picker_sub">アプリが写真や動画を求めたときに、一部のシステムアルバムしか表示されない「安全なアクセス」の代わりに、Xiaomi ギャラリーの選択画面を開きます。複数選択と選択数の上限はそのまま有効です。</string>
     <string name="pref_gallery_camera_title">選択画面にカメラを表示</string>
     <string name="pref_gallery_camera_sub">Xiaomi ギャラリーの選択画面の先頭にカメラを表示し、撮影した写真をそのまま使えるようにします。画像を 1 枚選択するときのみ有効で、「Xiaomi ギャラリーで写真を選択」をオンにする必要があります。</string>
+    <string name="pref_gallery_swipe_title">スワイプで複数選択</string>
+    <string name="pref_gallery_swipe_sub">Xiaomi ギャラリーの写真選択画面で、写真の上を横にスワイプすると複数の写真をまとめて選択・解除できます（ギャラリー本体と同じ操作）。「Xiaomi ギャラリーで写真を選択」をオンにする必要があります。</string>
     <string name="features_section_permission">権限のリクエスト</string>
     <string name="pref_permission_gallery_title">許可する写真を Xiaomi ギャラリーで選択</string>
     <string name="pref_permission_gallery_sub">アプリが写真へのアクセスを求めたときに一部の写真のみ許可を選ぶと、Xiaomi ギャラリーの選択画面で写真を選べます。ここでは写真の追加のみ可能で、許可済みの写真は取り消せません。取り消すには、システム設定でアプリの写真の権限をオフにしてください。</string>

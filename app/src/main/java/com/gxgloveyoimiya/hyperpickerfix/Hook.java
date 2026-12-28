@@ -10,6 +10,7 @@ import de.robv.android.xposed.callbacks.XC_LoadPackage;
  *   com.android.photopicker   —— “安全访问”照片选择器 → 小米相册完整选图界面
  *   com.android.intentresolver —— 系统选择框里加上小米相册
  *   com.android.providers.media.module —— 权限框“选择部分”的选图界面 → 小米相册
+ *   com.miui.gallery —— 小米相册选图界面的滑动多选
  */
 public class Hook implements IXposedHookLoadPackage {
     static final String TAG = "HyperPickerFix";
@@ -28,6 +29,8 @@ public class Hook implements IXposedHookLoadPackage {
             setup(lp, "媒体库", () -> PermissionPickHook.setup(lp.classLoader));
         } else if (ChooserHook.PKG.equals(lp.packageName)) {
             setup(lp, "选择框", () -> ChooserHook.setup(lp.classLoader));
+        } else if (GallerySwipeHook.PKG.equals(lp.packageName) && GallerySwipeHook.PKG.equals(lp.processName)) {
+            setup(lp, "小米相册", () -> GallerySwipeHook.setup(lp.classLoader));
         }
     }
 

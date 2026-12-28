@@ -19,6 +19,8 @@ final class Prefs {
     static final String CHOOSER_GALLERY = "chooser_gallery";
     /** 应用申请相册权限、在权限框里选“选择部分”时，也用小米相册选择要授权的照片 */
     static final String PERMISSION_GALLERY = "permission_gallery";
+    /** 小米相册选图界面里，在照片上横向滑动可连续勾选多张（相册主界面的手势，选图界面原本没有） */
+    static final String GALLERY_SWIPE_SELECT = "gallery_swipe_select";
 
     private static XSharedPreferences xsp;
     private static long lastCheck;

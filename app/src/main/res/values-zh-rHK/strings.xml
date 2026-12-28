@@ -35,6 +35,8 @@
     <string name="pref_gallery_picker_sub">應用程式請求選擇相片或影片時，開啟小米相簿的完整選圖介面，代替只顯示部分系統相簿的「安全存取」。多選和數量限制照常有效。</string>
     <string name="pref_gallery_camera_title">在選圖介面顯示拍照入口</string>
     <string name="pref_gallery_camera_sub">在小米相簿選圖介面的第一格顯示相機，可直接拍攝並選用。只在單選圖片時有效，須同時開啟「使用小米相簿選擇相片」。</string>
+    <string name="pref_gallery_swipe_title">滑動多選</string>
+    <string name="pref_gallery_swipe_sub">在小米相簿的選圖畫面中，從相片上橫向滑動即可連續勾選或取消多張，與相簿本身的操作一致。需同時開啟「使用小米相簿選擇相片」。</string>
     <string name="features_section_permission">權限要求</string>
     <string name="pref_permission_gallery_title">用小米相簿選擇授權相片</string>
     <string name="pref_permission_gallery_sub">應用程式要求相簿權限時選擇只允許部分相片，會改為在小米相簿的完整選圖介面中挑選。這裡只能追加相片，無法取消已授權的相片；如需收回，請在系統設定中關閉該應用程式的相片權限。</string>

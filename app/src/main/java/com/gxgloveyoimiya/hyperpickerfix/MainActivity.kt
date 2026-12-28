@@ -99,6 +99,7 @@ import top.yukonga.miuix.kmp.icon.extended.Link
 import top.yukonga.miuix.kmp.icon.extended.ListView
 import top.yukonga.miuix.kmp.icon.extended.Lock
 import top.yukonga.miuix.kmp.icon.extended.Report
+import top.yukonga.miuix.kmp.icon.extended.SelectAll
 import top.yukonga.miuix.kmp.icon.extended.Settings
 import top.yukonga.miuix.kmp.icon.extended.Translate
 import top.yukonga.miuix.kmp.icon.extended.Tune
@@ -137,6 +138,7 @@ private val FEATURE_KEYS = listOf(
     Prefs.GALLERY_PICKER,
     Prefs.CHOOSER_GALLERY,
     Prefs.GALLERY_CAMERA,
+    Prefs.GALLERY_SWIPE_SELECT,
     Prefs.PERMISSION_GALLERY,
 )
 
@@ -381,6 +383,7 @@ private fun appVersionFull(c: Context): Pair<String, Long> = try {
 private fun restartScope(): Boolean = try {
     // 媒体库只结束选图子进程：主进程负责 /sdcard 读写，强行停止会让存储暂时断开
     val cmd = "am force-stop ${PhotoPickerHook.PKG}; am force-stop ${ChooserHook.PKG}; " +
+        "am force-stop ${GallerySwipeHook.PKG}; " +
         "for p in $(pidof ${PermissionPickHook.PROCESS}); do kill \$p; done"
     Runtime.getRuntime().exec(arrayOf("su", "-c", cmd)).waitFor() == 0
 } catch (_: Throwable) {
@@ -480,6 +483,14 @@ private fun FeaturesPage(
                     icon = MiuixIcons.Regular.Image,
                     title = stringResource(R.string.pref_gallery_camera_title),
                     summary = stringResource(R.string.pref_gallery_camera_sub),
+                    onChange = { onFeatureChanged() },
+                )
+                PrefSwitch(
+                    repo = repo,
+                    key = Prefs.GALLERY_SWIPE_SELECT,
+                    icon = MiuixIcons.Regular.SelectAll,
+                    title = stringResource(R.string.pref_gallery_swipe_title),
+                    summary = stringResource(R.string.pref_gallery_swipe_sub),
                     onChange = { onFeatureChanged() },
                 )
             }
