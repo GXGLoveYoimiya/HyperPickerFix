@@ -16,6 +16,7 @@ Every feature has its own toggle and is off by default; enable what you need in 
 
 - **Pick photos with Xiaomi Gallery**: When an app asks for photos or videos, open the full Xiaomi Gallery picker instead of "Secure access". Multiple selection and selection limits still apply.
 - **Show camera in the picker**: Show a camera tile as the first item in the Xiaomi Gallery picker, so you can take a photo and use it directly. Works only when picking a single image.
+- **Swipe to select multiple photos**: In the Xiaomi Gallery picker, swipe sideways across photos to select or deselect several at once, like in the Gallery app itself.
 
 ### Permission requests
 
@@ -40,10 +41,11 @@ Every feature has its own toggle and is off by default; enable what you need in 
 ## Installation
 
 1. Download the APK from [Releases](https://github.com/GXGLoveYoimiya/HyperPickerFix/releases) and install it.
-2. Enable the module in LSPosed. These three scope entries are checked automatically:
+2. Enable the module in LSPosed. These four scope entries are checked automatically:
    - Photo picker (`com.android.photopicker`)
    - System chooser (`com.android.intentresolver`)
    - Media storage (`com.android.providers.media.module`), needed for "Pick allowed photos with Xiaomi Gallery"
+   - Xiaomi Gallery (`com.miui.gallery`), needed for "Swipe to select multiple photos"
 3. Open Hyper Picker Fix, turn on the features you need, then tap the button in the top-right corner of Home to restart the scope.
 
 ## Limitations

@@ -16,6 +16,7 @@
 
 - **使用小米相簿選取相片**：應用程式請求選取相片或影片時，開啟小米相簿的完整選圖介面，取代「安全存取」。複選與數量限制仍照常有效。
 - **在選圖介面顯示拍照入口**：在小米相簿選圖介面的第一格顯示相機，可直接拍攝並選用。僅在單選圖片時有效。
+- **滑動多選**：在小米相簿的選圖畫面中，從相片上橫向滑動即可連續勾選或取消多張，與相簿本身的操作一致。
 
 ### 權限要求
 
@@ -40,10 +41,11 @@
 ## 安裝
 
 1. 從 [Releases](https://github.com/GXGLoveYoimiya/HyperPickerFix/releases) 下載 APK 並安裝。
-2. 在 LSPosed 中啟用模組。作用域會自動勾選以下三項：
+2. 在 LSPosed 中啟用模組。作用域會自動勾選以下四項：
    - 相片選擇器（`com.android.photopicker`）
    - 系統選擇框（`com.android.intentresolver`）
    - 媒體儲存空間（`com.android.providers.media.module`），「用小米相簿選取授權相片」需要它
+   - 小米相簿（`com.miui.gallery`），「滑動多選」需要它
 3. 開啟 Hyper Picker Fix，開啟需要的功能，再點首頁右上角的按鈕重新啟動作用域。
 
 ## 限制

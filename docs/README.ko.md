@@ -16,6 +16,7 @@ HyperOS에서 앱이 사진을 선택할 때 모든 앨범이 표시되는 Xiaom
 
 - **Xiaomi 갤러리로 사진 선택**: 앱에서 사진이나 동영상을 요청할 때 "보안 액세스" 대신 Xiaomi 갤러리의 전체 선택 화면을 엽니다. 다중 선택과 선택 개수 제한은 그대로 적용됩니다.
 - **선택 화면에 카메라 표시**: Xiaomi 갤러리 선택 화면의 첫 번째 칸에 카메라를 표시하여 촬영한 사진을 바로 사용할 수 있습니다. 이미지를 한 장만 선택할 때만 작동합니다.
+- **스와이프로 여러 장 선택**: Xiaomi 갤러리 사진 선택 화면에서 사진 위를 가로로 스와이프하면 여러 장을 한 번에 선택하거나 해제할 수 있습니다(갤러리 앱과 같은 동작).
 
 ### 권한 요청
 
@@ -40,10 +41,11 @@ HyperOS에서 앱이 사진을 선택할 때 모든 앨범이 표시되는 Xiaom
 ## 설치
 
 1. [Releases](https://github.com/GXGLoveYoimiya/HyperPickerFix/releases)에서 APK를 받아 설치합니다.
-2. LSPosed에서 모듈을 활성화합니다. 범위에서는 다음 세 항목이 자동으로 선택됩니다.
+2. LSPosed에서 모듈을 활성화합니다. 범위에서는 다음 네 항목이 자동으로 선택됩니다.
    - 사진 선택기(`com.android.photopicker`)
    - 시스템 선택 창(`com.android.intentresolver`)
    - 미디어 저장소(`com.android.providers.media.module`): "허용할 사진을 Xiaomi 갤러리에서 선택"에 필요합니다
+   - Xiaomi 갤러리(`com.miui.gallery`): "스와이프로 여러 장 선택"에 필요합니다
 3. Hyper Picker Fix를 열어 필요한 기능을 켠 다음, 홈 오른쪽 위 버튼을 눌러 범위를 재시작합니다.
 
 ## 제한 사항

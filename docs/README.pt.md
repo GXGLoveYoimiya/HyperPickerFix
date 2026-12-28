@@ -16,6 +16,7 @@ Cada recurso tem sua própria chave e vem desativado por padrão; ative no módu
 
 - **Selecionar fotos com a Galeria Xiaomi**: quando um app solicitar fotos ou vídeos, abre o seletor completo da Galeria Xiaomi em vez de "Acesso seguro". A seleção múltipla e os limites de seleção continuam valendo.
 - **Mostrar câmera no seletor**: exibe um bloco da câmera como primeiro item no seletor da Galeria Xiaomi para tirar uma foto e usá-la diretamente. Funciona apenas ao selecionar uma única imagem.
+- **Deslizar para selecionar várias**: No seletor da Galeria Xiaomi, deslize na horizontal sobre as fotos para selecionar ou desmarcar várias de uma vez, como na própria Galeria.
 
 ### Solicitações de permissão
 
@@ -40,10 +41,11 @@ Cada recurso tem sua própria chave e vem desativado por padrão; ative no módu
 ## Instalação
 
 1. Baixe o APK em [Releases](https://github.com/GXGLoveYoimiya/HyperPickerFix/releases) e instale.
-2. Ative o módulo no LSPosed. Estes três itens do escopo são marcados automaticamente:
+2. Ative o módulo no LSPosed. Estes quatro itens do escopo são marcados automaticamente:
    - Seletor de fotos (`com.android.photopicker`)
    - Seletor do sistema (`com.android.intentresolver`)
    - Armazenamento de mídia (`com.android.providers.media.module`), necessário para "Escolher fotos permitidas com a Galeria Xiaomi"
+   - Galeria Xiaomi (`com.miui.gallery`), necessário para "Deslizar para selecionar várias"
 3. Abra o Hyper Picker Fix, ative os recursos que precisar e toque no botão do canto superior direito do Início para reiniciar o escopo.
 
 ## Limitações
