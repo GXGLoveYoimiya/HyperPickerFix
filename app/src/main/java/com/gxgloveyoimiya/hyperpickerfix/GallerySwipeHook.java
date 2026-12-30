@@ -4,9 +4,11 @@ import android.app.Activity;
 import android.content.Context;
 import android.content.ContextWrapper;
 import android.graphics.Rect;
+import android.view.HapticFeedbackConstants;
 import android.view.MotionEvent;
 import android.view.View;
 import android.view.ViewGroup;
+import android.view.ViewConfiguration;
 import android.view.ViewParent;
 
 import java.lang.ref.WeakReference;
@@ -22,6 +24,11 @@ import de.robv.android.xposed.XposedHelpers;
  * 选图界面没有接入它。这里把那套手势逻辑原样搬过来（判定方向、勾选规则、边缘自动滚动、
  * 通知外层别拦截的方式都照抄），只把“改勾选状态”换成点选图界面自己的勾选框，
  * 这样数量上限、连拍组等仍由选图界面自己处理。
+ *
+ * 两种起手方式都和相册一致：
+ * - 从照片上横向滑动；
+ * - 长按照片（相册里长按会把“竖向拖动也算滑选”打开，即 setLongPressPosition 里的 mScrollYMode2PickEnable），
+ *   之后往哪个方向拖都连续勾选，不会滚动列表。长按时震动并勾选这一张，和相册长按进入多选时一样。
  */
 final class GallerySwipeHook {
     static final String PKG = "com.miui.gallery";
@@ -45,6 +52,10 @@ final class GallerySwipeHook {
     private static int firstPos = -1, lastPos = -1, touchingPos = -1;
     private static boolean firstChecked;
     private static boolean userWantToScroll, xMode, yMode, fakeCancelSent, sendingCancel;
+    // 长按（判定方式同 GestureDetector：按满系统长按时长、期间手指没挪出 touchSlop）
+    private static float downX, downY;
+    private static int touchSlop;
+    private static Runnable longPressRunnable;
     // 自动滚动
     private static final int[] rvLoc = new int[2];
     private static final Rect visible = new Rect();
@@ -103,6 +114,11 @@ final class GallerySwipeHook {
             firstPos = lastPos = position(rv, child);
             firstChecked = isChecked(rv, child);
             resetVisibleRectAndHotSpot(rv);
+            downX = e.getX();
+            downY = e.getY();
+            touchSlop = ViewConfiguration.get(rv.getContext()).getScaledTouchSlop();
+            longPressRunnable = () -> onLongPress(rv);
+            rv.postDelayed(longPressRunnable, ViewConfiguration.getLongPressTimeout());
             // 从照片上开始的手势，不让外层的“照片/影集”标签页把横滑当翻页（相册主界面多选时也禁止翻页）
             for (ViewParent q = rv.getParent(); q != null; q = q.getParent()) {
                 String n = q.getClass().getName();
@@ -112,21 +128,12 @@ final class GallerySwipeHook {
         }
         if (rvRef == null || rvRef.get() != rv) return false;
         if (a == MotionEvent.ACTION_MOVE) {
+            if (longPressRunnable != null && Math.hypot(e.getX() - downX, e.getY() - downY) > touchSlop) {
+                cancelLongPress(rv);
+            }
             if (onTouchMove(rv, e)) {
-                disallowParents(rv);
-                if (!fakeCancelSent) {
-                    // 和相册一样：开始滑选时给列表发一个取消，照片的按下状态、列表滚动都结束
-                    MotionEvent cancel = MotionEvent.obtain(e);
-                    cancel.setAction(MotionEvent.ACTION_CANCEL);
-                    fakeCancelSent = true;
-                    sendingCancel = true;
-                    try {
-                        rv.dispatchTouchEvent(cancel);
-                    } finally {
-                        sendingCancel = false;
-                    }
-                    cancel.recycle();
-                }
+                cancelLongPress(rv);
+                takeOver(rv, e);
             }
             return fakeCancelSent;
         }
@@ -136,6 +143,48 @@ final class GallerySwipeHook {
             return consumed;
         }
         return fakeCancelSent;
+    }
+
+    /** 接管这次手势：外层别拦截；和相册一样给列表发一个取消，照片的按下状态、列表滚动都结束。 */
+    private static void takeOver(ViewGroup rv, MotionEvent e) {
+        disallowParents(rv);
+        if (fakeCancelSent) return;
+        MotionEvent cancel = e != null ? MotionEvent.obtain(e) : MotionEvent.obtain(
+                android.os.SystemClock.uptimeMillis(), android.os.SystemClock.uptimeMillis(),
+                MotionEvent.ACTION_CANCEL, curX, curY, 0);
+        cancel.setAction(MotionEvent.ACTION_CANCEL);
+        fakeCancelSent = true;
+        sendingCancel = true;
+        try {
+            rv.dispatchTouchEvent(cancel);
+        } finally {
+            sendingCancel = false;
+        }
+        cancel.recycle();
+    }
+
+    /**
+     * 长按：对应相册 mEnterActionModeListener（长按进入多选时震动）+ setLongPressPosition（打开竖向滑选）
+     * + performPickLongTouchPosition（勾选长按的这一张）。
+     */
+    private static void onLongPress(ViewGroup rv) {
+        longPressRunnable = null;
+        if (rvRef == null || rvRef.get() != rv || xMode || userWantToScroll || firstPos == -1) return;
+        View c = childUnder(rv, downX, downY);
+        if (c == null || position(rv, c) != firstPos || checkBox(rv, c) == null) return;
+        curX = lastX = downX;
+        curY = lastY = downY;
+        yMode = true;
+        takeOver(rv, null);
+        touchingPos = firstPos;
+        pickOrNotPickItems(rv);
+        lastPos = firstPos;
+        c.performHapticFeedback(HapticFeedbackConstants.LONG_PRESS);
+    }
+
+    private static void cancelLongPress(ViewGroup rv) {
+        if (longPressRunnable != null) rv.removeCallbacks(longPressRunnable);
+        longPressRunnable = null;
     }
 
     /** 对应 Scroller2PickHelper.onTouchMove。 */
@@ -267,8 +316,12 @@ final class GallerySwipeHook {
 
     private static void reset() {
         ViewGroup rv = rvRef == null ? null : rvRef.get();
-        if (rv != null) stopScroll(rv);
+        if (rv != null) {
+            stopScroll(rv);
+            cancelLongPress(rv);
+        }
         scrollRunnable = null;
+        longPressRunnable = null;
         rvRef = null;
         firstPos = lastPos = touchingPos = -1;
         userWantToScroll = xMode = yMode = fakeCancelSent = false;
