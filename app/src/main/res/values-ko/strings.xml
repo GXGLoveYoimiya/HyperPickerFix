@@ -36,7 +36,7 @@
     <string name="pref_gallery_camera_title">선택 화면에 카메라 표시</string>
     <string name="pref_gallery_camera_sub">Xiaomi 갤러리 선택 화면의 첫 번째 칸에 카메라를 표시하여 촬영한 사진을 바로 사용할 수 있습니다. 이미지를 한 장만 선택할 때 작동하며, \"Xiaomi 갤러리로 사진 선택\"을 함께 켜야 합니다.</string>
     <string name="pref_gallery_swipe_title">스와이프로 여러 장 선택</string>
-    <string name="pref_gallery_swipe_sub">Xiaomi 갤러리 사진 선택 화면에서 사진 위를 가로로 스와이프하면 여러 장을 한 번에 선택하거나 해제할 수 있습니다(갤러리 앱과 같은 동작). \"Xiaomi 갤러리로 사진 선택\"을 함께 켜야 합니다.</string>
+    <string name="pref_gallery_swipe_sub">Xiaomi 갤러리 사진 선택 화면에서 사진 위를 가로로 스와이프하거나 사진을 길게 누른 채 드래그하면 여러 장을 한 번에 선택하거나 해제할 수 있습니다(갤러리 앱과 같은 동작). \"Xiaomi 갤러리로 사진 선택\"을 함께 켜야 합니다.</string>
     <string name="features_section_permission">권한 요청</string>
     <string name="pref_permission_gallery_title">허용할 사진을 Xiaomi 갤러리에서 선택</string>
     <string name="pref_permission_gallery_sub">앱이 사진 접근 권한을 요청할 때 일부 사진만 허용을 선택하면 Xiaomi 갤러리의 전체 선택 화면에서 사진을 고릅니다. 여기서는 사진을 추가만 할 수 있고 허용한 사진을 취소할 수는 없습니다. 취소하려면 시스템 설정에서 앱의 사진 권한을 끄세요.</string>

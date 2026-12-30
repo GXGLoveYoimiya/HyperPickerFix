@@ -16,7 +16,7 @@ Cada recurso tem sua própria chave e vem desativado por padrão; ative no módu
 
 - **Selecionar fotos com a Galeria Xiaomi**: quando um app solicitar fotos ou vídeos, abre o seletor completo da Galeria Xiaomi em vez de "Acesso seguro". A seleção múltipla e os limites de seleção continuam valendo.
 - **Mostrar câmera no seletor**: exibe um bloco da câmera como primeiro item no seletor da Galeria Xiaomi para tirar uma foto e usá-la diretamente. Funciona apenas ao selecionar uma única imagem.
-- **Deslizar para selecionar várias**: No seletor da Galeria Xiaomi, deslize na horizontal sobre as fotos para selecionar ou desmarcar várias de uma vez, como na própria Galeria.
+- **Deslizar para selecionar várias**: No seletor da Galeria Xiaomi, deslize na horizontal sobre as fotos, ou toque e segure uma foto e arraste, para selecionar ou desmarcar várias de uma vez, como na própria Galeria.
 
 ### Solicitações de permissão
 

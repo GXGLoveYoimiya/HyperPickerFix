@@ -16,7 +16,7 @@ Every feature has its own toggle and is off by default; enable what you need in 
 
 - **Pick photos with Xiaomi Gallery**: When an app asks for photos or videos, open the full Xiaomi Gallery picker instead of "Secure access". Multiple selection and selection limits still apply.
 - **Show camera in the picker**: Show a camera tile as the first item in the Xiaomi Gallery picker, so you can take a photo and use it directly. Works only when picking a single image.
-- **Swipe to select multiple photos**: In the Xiaomi Gallery picker, swipe sideways across photos to select or deselect several at once, like in the Gallery app itself.
+- **Swipe to select multiple photos**: In the Xiaomi Gallery picker, swipe sideways across photos, or long-press a photo and drag, to select or deselect several at once, like in the Gallery app itself.
 
 ### Permission requests
 

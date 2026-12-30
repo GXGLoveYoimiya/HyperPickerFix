@@ -36,7 +36,7 @@
     <string name="pref_gallery_camera_title">Kamera in der Auswahl anzeigen</string>
     <string name="pref_gallery_camera_sub">Zeigt eine Kamera-Kachel als erstes Element in der Auswahl der Xiaomi Galerie an, um direkt ein Foto aufzunehmen und zu verwenden. Funktioniert nur bei Einzelauswahl eines Bildes und erfordert „Fotos mit Xiaomi Galerie auswählen“.</string>
     <string name="pref_gallery_swipe_title">Wischen zur Mehrfachauswahl</string>
-    <string name="pref_gallery_swipe_sub">Im Bildauswahl-Bildschirm der Xiaomi-Galerie seitlich über Fotos wischen, um mehrere auf einmal aus- oder abzuwählen – wie in der Galerie selbst. Erfordert „Fotos mit Xiaomi Galerie auswählen“.</string>
+    <string name="pref_gallery_swipe_sub">Im Bildauswahl-Bildschirm der Xiaomi-Galerie seitlich über Fotos wischen oder ein Foto gedrückt halten und ziehen, um mehrere auf einmal aus- oder abzuwählen – wie in der Galerie selbst. Erfordert „Fotos mit Xiaomi Galerie auswählen“.</string>
     <string name="features_section_permission">Berechtigungsanfragen</string>
     <string name="pref_permission_gallery_title">Erlaubte Fotos mit der Xiaomi Galerie auswählen</string>
     <string name="pref_permission_gallery_sub">Wenn eine App Zugriff auf Fotos anfordert und Sie nur einige Fotos erlauben, wählen Sie diese in der vollständigen Auswahlansicht der Xiaomi Galerie aus. Hier können Fotos nur hinzugefügt, nicht entfernt werden; zum Widerrufen deaktivieren Sie die Fotoberechtigung der App in den Systemeinstellungen.</string>

@@ -16,7 +16,7 @@ Chaque fonction possède son propre interrupteur et est désactivée par défaut
 
 - **Sélectionner les photos avec la Galerie Xiaomi** : lorsqu'une application demande des photos ou des vidéos, ouvre le sélecteur complet de la Galerie Xiaomi au lieu de « Accès sécurisé ». La sélection multiple et les limites de sélection restent actives.
 - **Afficher l'appareil photo dans le sélecteur** : affiche une vignette appareil photo en première position dans le sélecteur de la Galerie Xiaomi afin de prendre une photo et de l'utiliser directement. Fonctionne uniquement lors de la sélection d'une seule image.
-- **Balayer pour sélectionner plusieurs photos** : Dans le sélecteur de la Galerie Xiaomi, balayez horizontalement sur les photos pour en sélectionner ou désélectionner plusieurs à la fois, comme dans la Galerie elle-même.
+- **Balayer pour sélectionner plusieurs photos** : Dans le sélecteur de la Galerie Xiaomi, balayez horizontalement sur les photos, ou appuyez longuement sur une photo puis faites glisser, pour en sélectionner ou désélectionner plusieurs à la fois, comme dans la Galerie elle-même.
 
 ### Demandes d'autorisation
 

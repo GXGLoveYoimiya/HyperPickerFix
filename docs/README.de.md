@@ -16,7 +16,7 @@ Jede Funktion hat einen eigenen Schalter und ist standardmäßig ausgeschaltet; 
 
 - **Fotos mit Xiaomi Galerie auswählen**: Wenn eine App Fotos oder Videos anfordert, wird statt „Sicherer Zugriff“ die vollständige Auswahlansicht der Xiaomi Galerie geöffnet. Mehrfachauswahl und Auswahllimits gelten weiterhin.
 - **Kamera in der Auswahl anzeigen**: Zeigt eine Kamera-Kachel als erstes Element in der Auswahl der Xiaomi Galerie an, um direkt ein Foto aufzunehmen und zu verwenden. Funktioniert nur bei Einzelauswahl eines Bildes.
-- **Wischen zur Mehrfachauswahl**: Im Bildauswahl-Bildschirm der Xiaomi-Galerie seitlich über Fotos wischen, um mehrere auf einmal aus- oder abzuwählen – wie in der Galerie selbst.
+- **Wischen zur Mehrfachauswahl**: Im Bildauswahl-Bildschirm der Xiaomi-Galerie seitlich über Fotos wischen oder ein Foto gedrückt halten und ziehen, um mehrere auf einmal aus- oder abzuwählen – wie in der Galerie selbst.
 
 ### Berechtigungsanfragen
 

@@ -36,7 +36,7 @@
     <string name="pref_gallery_camera_title">Afficher l\'appareil photo dans le sélecteur</string>
     <string name="pref_gallery_camera_sub">Affiche une vignette appareil photo en première position dans le sélecteur de la Galerie Xiaomi afin de prendre une photo et de l\'utiliser directement. Fonctionne uniquement lors de la sélection d\'une seule image et nécessite « Sélectionner les photos avec la Galerie Xiaomi ».</string>
     <string name="pref_gallery_swipe_title">Balayer pour sélectionner plusieurs photos</string>
-    <string name="pref_gallery_swipe_sub">Dans le sélecteur de la Galerie Xiaomi, balayez horizontalement sur les photos pour en sélectionner ou désélectionner plusieurs à la fois, comme dans la Galerie elle-même. Nécessite « Sélectionner les photos avec la Galerie Xiaomi ».</string>
+    <string name="pref_gallery_swipe_sub">Dans le sélecteur de la Galerie Xiaomi, balayez horizontalement sur les photos, ou appuyez longuement sur une photo puis faites glisser, pour en sélectionner ou désélectionner plusieurs à la fois, comme dans la Galerie elle-même. Nécessite « Sélectionner les photos avec la Galerie Xiaomi ».</string>
     <string name="features_section_permission">Demandes d\'autorisation</string>
     <string name="pref_permission_gallery_title">Choisir les photos autorisées avec la Galerie Xiaomi</string>
     <string name="pref_permission_gallery_sub">Lorsqu\'une application demande l\'accès aux photos et que vous choisissez de n\'en autoriser que certaines, choisissez-les dans le sélecteur complet de la Galerie Xiaomi. Ici, vous pouvez seulement ajouter des photos, pas en retirer ; pour révoquer l\'accès, désactivez l\'autorisation Photos de l\'application dans les paramètres du système.</string>

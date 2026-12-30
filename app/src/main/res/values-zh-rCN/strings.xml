@@ -36,7 +36,7 @@
     <string name="pref_gallery_camera_title">在选图界面显示拍照入口</string>
     <string name="pref_gallery_camera_sub">在小米相册选图界面的第一格显示相机，可直接拍摄并选用。仅在单选图片时有效，需同时开启“使用小米相册选择照片”。</string>
     <string name="pref_gallery_swipe_title">滑动多选</string>
-    <string name="pref_gallery_swipe_sub">在小米相册的选图界面中，从照片上横向滑动即可连续勾选或取消多张，和相册本身的操作一致。需同时开启“使用小米相册选择照片”。</string>
+    <string name="pref_gallery_swipe_sub">在小米相册的选图界面中，从照片上横向滑动，或长按照片后拖动，即可连续勾选或取消多张，和相册本身的操作一致。需同时开启“使用小米相册选择照片”。</string>
     <string name="features_section_permission">权限申请</string>
     <string name="pref_permission_gallery_title">用小米相册选择授权照片</string>
     <string name="pref_permission_gallery_sub">应用申请相册权限时选择“选择部分”，会改为在小米相册的完整选图界面中挑选照片。这里只能追加照片，不能取消已授权的照片；如需收回，请在系统设置中关闭该应用的照片权限。</string>

@@ -36,7 +36,7 @@
     <string name="pref_gallery_camera_title">Mostrar câmera no seletor</string>
     <string name="pref_gallery_camera_sub">Exibe um bloco da câmera como primeiro item no seletor da Galeria Xiaomi para tirar uma foto e usá-la diretamente. Funciona apenas ao selecionar uma única imagem e requer \"Selecionar fotos com a Galeria Xiaomi\".</string>
     <string name="pref_gallery_swipe_title">Deslizar para selecionar várias</string>
-    <string name="pref_gallery_swipe_sub">No seletor da Galeria Xiaomi, deslize na horizontal sobre as fotos para selecionar ou desmarcar várias de uma vez, como na própria Galeria. Requer \"Selecionar fotos com a Galeria Xiaomi\".</string>
+    <string name="pref_gallery_swipe_sub">No seletor da Galeria Xiaomi, deslize na horizontal sobre as fotos, ou toque e segure uma foto e arraste, para selecionar ou desmarcar várias de uma vez, como na própria Galeria. Requer \"Selecionar fotos com a Galeria Xiaomi\".</string>
     <string name="features_section_permission">Solicitações de permissão</string>
     <string name="pref_permission_gallery_title">Escolher fotos permitidas com a Galeria Xiaomi</string>
     <string name="pref_permission_gallery_sub">Quando um app solicitar acesso às fotos e você permitir apenas algumas, escolha-as no seletor completo da Galeria Xiaomi. Aqui só é possível adicionar fotos, não removê-las; para revogar o acesso, desative a permissão de fotos do app nas configurações do sistema.</string>
